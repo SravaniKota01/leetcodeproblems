@@ -16,6 +16,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0066-plus-one) |
@@ -98,6 +99,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0012-integer-to-roman) |
 | [0205-isomorphic-strings](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0387-first-unique-character-in-a-string) |

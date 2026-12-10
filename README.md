@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0067-add-binary) |

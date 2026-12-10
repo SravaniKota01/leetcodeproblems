@@ -36,6 +36,7 @@
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0012-integer-to-roman) |
+| [0058-length-of-last-word](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0205-isomorphic-strings) |

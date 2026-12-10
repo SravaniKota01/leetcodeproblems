@@ -28,6 +28,7 @@
 | [0088-merge-sorted-array](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0137-single-number-ii) |
+| [0169-majority-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0169-majority-element) |
 | [0724-find-pivot-index](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0724-find-pivot-index) |
 | [0989-add-to-array-form-of-integer](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0989-add-to-array-form-of-integer) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -112,6 +113,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0012-integer-to-roman) |
+| [0169-majority-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0387-first-unique-character-in-a-string) |
 | [2670-find-the-distinct-difference-array](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2670-find-the-distinct-difference-array) |
@@ -122,11 +124,13 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0169-majority-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SravaniKota01/leetcodeproblems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Greedy
 |  |
@@ -145,4 +149,12 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0070-climbing-stairs) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

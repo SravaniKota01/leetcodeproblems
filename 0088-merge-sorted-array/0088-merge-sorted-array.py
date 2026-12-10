@@ -1,6 +1,15 @@
-class Solution(object):
-    def merge(self, nums1, m, nums2, n):
-       nums1[m:] = nums2
-       nums1.sort()
-       return nums1
+class Solution:
+    def merge(self, nums1: list[int], m: int, nums2: list[int], n: int) -> None:
+        """
+        Do not return anything, modify nums1 in-place instead.
+        """
+        l=[]
+        for i in range(m):
+            l.append(nums1[i])
+        for i in range(n):
+            l.append(nums2[i])
+        l.sort()
+       
+        for i in range(len(l)):
+            nums1[i]=l[i]
         

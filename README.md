@@ -10,6 +10,7 @@
 | [0066-plus-one](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0415-add-strings) |
@@ -132,9 +133,14 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0392-is-subsequence) |
 ## Newton's Method
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->

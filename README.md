@@ -9,6 +9,7 @@
 | [0050-powx-n](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0415-add-strings) |
@@ -82,6 +83,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0069-sqrtx) |
 | [0278-first-bad-version](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0278-first-bad-version) |
 ## Interactive
 |  |
@@ -131,4 +133,8 @@
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0392-is-subsequence) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

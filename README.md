@@ -26,6 +26,7 @@
 | [0035-search-insert-position](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0137-single-number-ii) |
 | [0724-find-pivot-index](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0724-find-pivot-index) |
 | [0989-add-to-array-form-of-integer](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0989-add-to-array-form-of-integer) |
@@ -63,6 +64,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0231-power-of-two) |
 | [0693-binary-number-with-alternating-bits](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0693-binary-number-with-alternating-bits) |

@@ -20,6 +20,7 @@
 | [0001-two-sum](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0088-merge-sorted-array) |
 | [0137-single-number-ii](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0137-single-number-ii) |
@@ -78,6 +79,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0035-search-insert-position) |
 | [0278-first-bad-version](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0278-first-bad-version) |
 ## Interactive
 |  |

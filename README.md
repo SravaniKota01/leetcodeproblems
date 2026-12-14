@@ -34,6 +34,7 @@
 | [0169-majority-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0724-find-pivot-index) |
 | [0989-add-to-array-form-of-integer](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0989-add-to-array-form-of-integer) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -64,6 +65,7 @@
 | [0088-merge-sorted-array](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0392-is-subsequence) |

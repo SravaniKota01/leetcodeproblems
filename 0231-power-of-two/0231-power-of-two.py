@@ -1,12 +1,7 @@
-class Solution(object):
-    def isPowerOfTwo(self, n):
-        if n <= 0:
-            return False
-        else:
-            while n % 2 == 0:
-                n = n // 2
-            if n == 1:
+class Solution:
+    def isPowerOfTwo(self, n: int) -> bool:
+        for i in range(n.bit_length()):
+            if 2**i==n:
                 return True
-            else:
-                return False
+        return False
         

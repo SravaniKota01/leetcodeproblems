@@ -14,6 +14,7 @@
 | [0202-happy-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0263-ugly-number) |
 | [0415-add-strings](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0989-add-to-array-form-of-integer) |
 | [2544-alternating-digit-sum](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2544-alternating-digit-sum) |

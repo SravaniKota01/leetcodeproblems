@@ -56,6 +56,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0415-add-strings) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Two Pointers
 |  |
@@ -133,6 +134,7 @@
 | [0242-valid-anagram](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0387-first-unique-character-in-a-string) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2670-find-the-distinct-difference-array](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2670-find-the-distinct-difference-array) |
 ## Queue
 |  |
@@ -143,6 +145,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0387-first-unique-character-in-a-string) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -183,4 +186,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0202-happy-number) |
+## Sliding Window
+|  |
+| ------- |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 <!---LeetCode Topics End-->

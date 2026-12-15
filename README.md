@@ -37,6 +37,7 @@
 | [0283-move-zeroes](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0724-find-pivot-index) |
 | [0989-add-to-array-form-of-integer](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0989-add-to-array-form-of-integer) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2574-left-and-right-sum-differences](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2574-left-and-right-sum-differences) |
 | [2670-find-the-distinct-difference-array](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2670-find-the-distinct-difference-array) |
@@ -154,6 +155,7 @@
 | [0217-contains-duplicate](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0268-missing-number) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SravaniKota01/leetcodeproblems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Greedy
 |  |
@@ -190,4 +192,5 @@
 |  |
 | ------- |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 <!---LeetCode Topics End-->

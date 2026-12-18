@@ -18,6 +18,7 @@
 | [0268-missing-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0989-add-to-array-form-of-integer) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2544-alternating-digit-sum](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2544-alternating-digit-sum) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SravaniKota01/leetcodeproblems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Array

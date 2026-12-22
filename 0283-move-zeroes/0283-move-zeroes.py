@@ -1,10 +1,15 @@
 class Solution:
     def moveZeroes(self, nums: list[int]) -> None:
-        """
-        Do not return anything, modify nums in-place instead.
-        """
-        j=0
-        for i in range(len(nums)):
-            if nums[i]!=0:
-                nums[i],nums[j]=nums[j],nums[i]
-                j=j+1
+        zero_count = 0
+        while 0 in nums:
+            nums.remove(0)
+            zero_count += 1
+        i = 0
+        while i < zero_count:
+            nums.append(0)
+            i += 1
+             
+
+
+
+        

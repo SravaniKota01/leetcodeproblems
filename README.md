@@ -199,4 +199,20 @@
 | ------- |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/SravaniKota01/leetcodeproblems/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+## Stack
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0094-binary-tree-inorder-traversal) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->

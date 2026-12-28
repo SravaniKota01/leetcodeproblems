@@ -35,6 +35,7 @@
 | [0137-single-number-ii](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0724-find-pivot-index) |
@@ -129,6 +130,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/SravaniKota01/leetcodeproblems/tree/master/0724-find-pivot-index) |
 | [2574-left-and-right-sum-differences](https://github.com/SravaniKota01/leetcodeproblems/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
